@@ -2,6 +2,27 @@
   "name": "skillreach",
   "version": "0.1.0",
   "description": "Reachability-ranked audit for AI agent skills: does untrusted input actually reach the vulnerable code?",
+  "license": "MIT",
+  "homepage": "https://github.com/Gabzkk/skillreach#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gabzkk/skillreach.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Gabzkk/skillreach/issues"
+  },
+  "keywords": [
+    "ai-security",
+    "agent-skills",
+    "reachability-analysis",
+    "appsec",
+    "sarif",
+    "osv",
+    "bwrap",
+    "claude-code",
+    "bun",
+    "typescript"
+  ],
   "bin": {
     "skillreach": "./bin/skillreach"
   },
