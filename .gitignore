@@ -1,0 +1,8 @@
+node_modules/
+bun.lock
+.cache/
+.directory
+.planning/
+ISA.md
+data/*.tmp
+*.log

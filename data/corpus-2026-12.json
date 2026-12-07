@@ -1,0 +1,2818 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-12-07T11:33:29.944Z",
+  "anonymized": true,
+  "enumerationCommand": "bun bin/skillreach scan --inventory --anonymize --json",
+  "scanCommand": "bun bin/skillreach scan --offline --anonymize --json",
+  "corpusSha256": "cbb83a5a2aa37f536ed6f34a2313c7628e08a71bdc5ee3cb40274ab8f71da453",
+  "rawTotal": 307,
+  "uniqueTotal": 197,
+  "byClass": {
+    "scripted-with-lockfile": 6,
+    "scripted-no-lockfile": 81,
+    "prose-only": 110
+  },
+  "trees": [
+    {
+      "id": "hermes",
+      "root": "<redacted>",
+      "exists": true,
+      "totalSkills": 83,
+      "byClass": {
+        "scripted-with-lockfile": 0,
+        "scripted-no-lockfile": 18,
+        "prose-only": 65
+      },
+      "scriptFiles": 90,
+      "treeSha256": "cdc4f18b96756e18ef247fead23b3a07f3e3118896c29be2d060e5ca3cbfa596"
+    },
+    {
+      "id": "claude",
+      "root": "<redacted>",
+      "exists": true,
+      "totalSkills": 110,
+      "byClass": {
+        "scripted-with-lockfile": 6,
+        "scripted-no-lockfile": 62,
+        "prose-only": 42
+      },
+      "scriptFiles": 428,
+      "treeSha256": "dd0f8e7ff1e317ff8cb87759b68b2c97bf390c1dc5081b0b283589dacd857c9d"
+    },
+    {
+      "id": "agy-plugins",
+      "root": "<redacted>",
+      "exists": true,
+      "totalSkills": 4,
+      "byClass": {
+        "scripted-with-lockfile": 0,
+        "scripted-no-lockfile": 1,
+        "prose-only": 3
+      },
+      "scriptFiles": 1,
+      "treeSha256": "42b00c4e0ced688bfef3bf79ef3f3d32bd67ca17273d3da7760eb1e098780a23"
+    },
+    {
+      "id": "lifeos-runtime",
+      "root": "<redacted>",
+      "exists": true,
+      "totalSkills": 110,
+      "byClass": {
+        "scripted-with-lockfile": 6,
+        "scripted-no-lockfile": 62,
+        "prose-only": 42
+      },
+      "scriptFiles": 428,
+      "treeSha256": "dd0f8e7ff1e317ff8cb87759b68b2c97bf390c1dc5081b0b283589dacd857c9d"
+    }
+  ],
+  "scanSummary": {
+    "skillsScanned": 197,
+    "counts": {
+      "reachable": 408,
+      "unreachable": 341,
+      "unknown": 214,
+      "ignored": 0,
+      "unknownByReason": {
+        "UNKNOWN_SUBPROCESS_CHAIN": 119,
+        "UNKNOWN_DYNAMIC_IMPORT": 42,
+        "UNKNOWN_NO_LOCKFILE": 2,
+        "UNKNOWN_PROSE_ONLY_COMMAND": 51
+      }
+    },
+    "byRuleId": {
+      "SR-SHELL-001": 39,
+      "SR-CRED-001": 40,
+      "SR-FS-001": 592,
+      "SR-NET-001": 109,
+      "SR-DEP-001": 53,
+      "SR-BREAK-001": 77,
+      "SR-DEP-LOCK": 2,
+      "SR-PROSE-001": 51
+    },
+    "bySinkClass": {
+      "SINK_SHELL_EXEC": 155,
+      "SINK_CRED_READ": 40,
+      "SINK_FS_WRITE_OUTSIDE": 592,
+      "SINK_NET_WRITE": 109,
+      "SINK_DEP_CALL": 67
+    },
+    "byVerdictAndRule": {
+      "reachable:SR-SHELL-001": 28,
+      "reachable:SR-CRED-001": 39,
+      "reachable:SR-FS-001": 297,
+      "reachable:SR-NET-001": 44,
+      "unknown:SR-FS-001": 70,
+      "unknown:SR-DEP-001": 1,
+      "unknown:SR-SHELL-001": 1,
+      "unknown:SR-BREAK-001": 77,
+      "unknown:SR-NET-001": 12,
+      "unknown:SR-DEP-LOCK": 2,
+      "unknown:SR-PROSE-001": 51,
+      "unreachable:SR-DEP-001": 52,
+      "unreachable:SR-FS-001": 225,
+      "unreachable:SR-SHELL-001": 10,
+      "unreachable:SR-CRED-001": 1,
+      "unreachable:SR-NET-001": 53
+    },
+    "osvAdvisories": {
+      "total": 53,
+      "byVerdict": {
+        "reachable": 0,
+        "unreachable": 52,
+        "unknown": 1,
+        "ignored": 0
+      }
+    }
+  },
+  "skills": [
+    {
+      "skill": "skill:00ecb7e4c2cd",
+      "skillHash": "00ecb7e4c2cd6e5a9f7c36e2ff25e03d945776cdc26d576d4316616f2f3ffbf8",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:03c93944ad89",
+      "skillHash": "03c93944ad89ff64f3f69134992c4ddd09d20dc7031e45cad5eddda06c71f8c7",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:071d9ebbc8df",
+      "skillHash": "071d9ebbc8df616b9e7800c61d9faef14943c4d4de2fc467932b68323b6fde42",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 2,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:07cf5e3bd0fc",
+      "skillHash": "07cf5e3bd0fcb6a5496719e860b720f419539e8af7c80d5e890e0e3099b2e99e",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 4,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:07cfa382303f",
+      "skillHash": "07cfa382303f01c694597dcbf6c6562a4fb128542e12c2ec1ec4aafd23986b5b",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:07fe6e273583",
+      "skillHash": "07fe6e273583632bc6ab795f746f55a0f63ba6717b5329555eda72f04fbf5866",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:09b483eb0a9c",
+      "skillHash": "09b483eb0a9cf9afa30320f3a324c368f23f85cccaf1480629c8959bae115bfa",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 12,
+      "languages": [
+        "shell",
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:09ffeadd2e41",
+      "skillHash": "09ffeadd2e4134970246dc9711438c2b924097695e65246badbc3e978a5675c0",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:0b3e31a0a676",
+      "skillHash": "0b3e31a0a6764a3b12b12f5e7b27b22de8b64fa3c644a1fe28d39f00f72b3131",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:0b60f1822d58",
+      "skillHash": "0b60f1822d58860749bb6b06d12fbe938485aab66abdc23485bf28e38d6e0fb3",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:0e4bec2e4668",
+      "skillHash": "0e4bec2e4668a50283352ee1cd7f5ca4b965fab2a4e0a8739aa2df4150f17be0",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:0f013bbcd9d1",
+      "skillHash": "0f013bbcd9d12ffc895d721664d7edc365ac6badea0d77dbdfb0eaa8f50edce7",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:106120311530",
+      "skillHash": "106120311530206c141ddc9fa5b5fdc4b2dd0e77c4b552a66a90d928280ae41f",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:10b1d5ce7e47",
+      "skillHash": "10b1d5ce7e474a6b55ae45a810abeef2c718c53ed9177dcaf900ebd096b2102d",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:11b2be0bac43",
+      "skillHash": "11b2be0bac4329b220be4b35827621474c1f11906b2b895711c230ad92bdc2a9",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:12181d7a400b",
+      "skillHash": "12181d7a400b059560936848800a502cd56048276509e917edd90aa3d172001b",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "python"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:1290c9f4f268",
+      "skillHash": "1290c9f4f268ed45f731b9509563edd043296aaf29e25e43ad03d6b2145d5e0a",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:162e0e3d590f",
+      "skillHash": "162e0e3d590ffa1a4ac222f891c577fa85b8e622b7c9c8a77d866b863d6163e8",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:18c207654142",
+      "skillHash": "18c207654142e351558a6161b078b32311880517b7e47adf5efee73fa914168d",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:193843bc5073",
+      "skillHash": "193843bc5073ca7ab8af11a4a635a913f669e36cf9fa771fc17017f0d8d48c09",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:2295ccc23077",
+      "skillHash": "2295ccc23077612faf40d0fd570151f0e22a913ee95ee1b00871d8774309daf0",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 5,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:229c91c40f28",
+      "skillHash": "229c91c40f288ef50dd2aeac74f4d9464e39bd45ecfbfd9287cec90d82ebe258",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:23664e10617e",
+      "skillHash": "23664e10617e7df7efb9aa310d6e64f6076749bbd33dd00f11ccba7fdf79b9e7",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:23c8a2c3e8e7",
+      "skillHash": "23c8a2c3e8e73a8dc9dac991b3923e34aadf8cca972d3d3952e9085506261153",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:28039b51b11c",
+      "skillHash": "28039b51b11c3b917457cd35f8869ec5ca1ebc84bf31d257411bfc8152cfd565",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 11,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:28416e3cce9e",
+      "skillHash": "28416e3cce9e9dd988194588df490b6ab1983a83179d2c211b48409720d4b506",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 2,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:2a0dc46b9381",
+      "skillHash": "2a0dc46b93815bbf329d63cca6d8abfcbd6fa6de4e79ec64512089179539017d",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 2,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:2b002864debf",
+      "skillHash": "2b002864debfd7b847556fb0a1631fe196fb1f567a7578d3b00b683882093f80",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "python"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:2d30db99d584",
+      "skillHash": "2d30db99d5849582ddab2f6decc99079707a2336e77022424440ec017fc303e9",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:2d3a9b9eb354",
+      "skillHash": "2d3a9b9eb35406692ecdb32322a3cb1eb322e391e4c53fe8f1596ef6b718e52c",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:2dec82dab967",
+      "skillHash": "2dec82dab967156fce6e6c7dc5c4a2368cb6819f0cad10a7df9d8f9cb9bc9a19",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-with-lockfile",
+      "scriptCount": 29,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [
+        "package.json"
+      ],
+      "lockfiles": [
+        "bun.lock"
+      ]
+    },
+    {
+      "skill": "skill:2f5b55fdd1ce",
+      "skillHash": "2f5b55fdd1cebd8d25a493b8173aaa6d87254d5f12b6364ab44778670e2d9c25",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:3247c0aa4b8d",
+      "skillHash": "3247c0aa4b8db3aeeaec032fd8388e6e3238947e786eda746bb5a028c29c312e",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:3371c26e3043",
+      "skillHash": "3371c26e3043733a2ca8b8213e2b00b1e72a956a4ec7732e3c1cb50895348880",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:337296876512",
+      "skillHash": "337296876512dd0a7ab763c1d6ff4712254965cd531743d13916cf4b95d97540",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:3496ea264730",
+      "skillHash": "3496ea26473067998b2e96df568b5619454c8e090b9da2bdddec36632847f32a",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:35c6c64cce42",
+      "skillHash": "35c6c64cce42cf58f4938f6fed82257dbf3581ecae276a9e3b8f982da3a8e3e8",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:35d611fb0f97",
+      "skillHash": "35d611fb0f97c961417223de25d1ea29dda802b0d196d5c0de0ed15aa3c03274",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:3659854c4f37",
+      "skillHash": "3659854c4f37f5fe251ff7a891710771da09ec11a1b571e3d8026e6c0412f434",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:36a0ab01257b",
+      "skillHash": "36a0ab01257b6829ac4d01683b9cb2751f841190c83f8086730ce74a08ace7f4",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:3a6843a71988",
+      "skillHash": "3a6843a719883b3821ea46883565262c23806f88f55e4d9124976ba4b9c2e16b",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 2,
+      "languages": [
+        "python"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:3a7cdfb87376",
+      "skillHash": "3a7cdfb873768481d7836585273259e1b76d1c279ef72eec0d7df5e87b662cda",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:3bf91e9101ce",
+      "skillHash": "3bf91e9101ce891e908609e2abe902a1d56103b264203eee165b8fa6651322d5",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 4,
+      "languages": [
+        "js",
+        "shell"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:3c2bd82d432c",
+      "skillHash": "3c2bd82d432c1731616ea2809b86006db9891bef20f4edf325916578045c9668",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:3d23ba7aa378",
+      "skillHash": "3d23ba7aa378241962cde51a1aa5c0ec016c08dc365d92e7dd74c86bec5a2027",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:4129645ab704",
+      "skillHash": "4129645ab70490fb47c488100a39f2ddb2229d5de4dabe25ec14d49386705a99",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:4217bb51c997",
+      "skillHash": "4217bb51c997fc0152ccfa700ef5b57057adf4ca0e9b3205d9dc898137204596",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:448a961ed5ed",
+      "skillHash": "448a961ed5edda8d8b17451d8a8efe3fff1979f09d3da78455c07493df2ae139",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:4596d3e32bd4",
+      "skillHash": "4596d3e32bd4a354afafc5c71ce43fc6a6a5515999919b85daa1076173ff5724",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:4665225dce01",
+      "skillHash": "4665225dce01d99b576e8d1c19cbe8098572582e9d9686718aebf8b5fa259c9f",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 3,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:47def4021800",
+      "skillHash": "47def402180013bffab79959d014fc59ca6f5bd0d50ecd747264787090e8a4b4",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:483bd838c62e",
+      "skillHash": "483bd838c62e5b35da8ff34e9d2ef1bee7a3adb94a4adbfb3a8656ec810beddf",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:4858d2f8093d",
+      "skillHash": "4858d2f8093d0756aad7b86b797fc2398bdb6a490e8f13eba09037a85b599e35",
+      "trees": [
+        "agy-plugins"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:48a3f74ce12c",
+      "skillHash": "48a3f74ce12ceea8db72ef6083eae773d083ace30e30598c69b8dae6833611eb",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:4a379b3cf6b0",
+      "skillHash": "4a379b3cf6b0f6f24a382e7e952b8ab83ea7169de0813e2c8e2e861708010ec9",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:4b1085d1f002",
+      "skillHash": "4b1085d1f002e4aa857a8bf297ad48d485ec23171bdc21b1df9f19b0fbd911f9",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:4d72bc2bbf6b",
+      "skillHash": "4d72bc2bbf6b23799b6fc1b8158bbe326555e42a05ee8cca3633bbc59460782b",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:4dc4d38602fb",
+      "skillHash": "4dc4d38602fb23cf7ff95b357046a4b37abe73c41c85892ce7f1a1a740dc65e9",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:4f07ab5e02c2",
+      "skillHash": "4f07ab5e02c20dac67cf1ed45eacec481d0e0d4a5b8191710e1e1bf106fb9ffd",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:51e6d77c1c7e",
+      "skillHash": "51e6d77c1c7e5f2d0ce023440c6ebc831c7f38ea61fffe27affa3271ef177cd9",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:52089d331c6a",
+      "skillHash": "52089d331c6a0fd70a93738ce7afab8c13bd932dc996b3860960d0780cb2b892",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:52c328ac1eb3",
+      "skillHash": "52c328ac1eb39ef61b4cc4633dacefb8576d4926603b415f1bed7f8c730d5e72",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 10,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:536616a242a9",
+      "skillHash": "536616a242a933c58bc0a6a32b9ee7bc6c705446832b6cec867655599d86f09e",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:583a56ebb043",
+      "skillHash": "583a56ebb0435c8c747f1e4c6753c30d7d30920b3acf184cdfc8722c050ab0ed",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:58f4e9c3c079",
+      "skillHash": "58f4e9c3c079bc8337b8d941244f6970175431cbe52f9636d5c499830a9f007e",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:5c29cb2d4568",
+      "skillHash": "5c29cb2d4568e1c043770f4bcb6cbc4c05baeced6263d00f1bcbac91ef9af29f",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:5f9033d264d0",
+      "skillHash": "5f9033d264d08ff81e200aa8e0d7fa38ff603233c69474f83a1313b5892bf72b",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "shell"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:60287378e05a",
+      "skillHash": "60287378e05afe61bfea9a73c75207a0e5839618dd34ae9038cfcf243992500f",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:639777336719",
+      "skillHash": "6397773367196b1b7348276a5a70888804117eb3937263ad9223b4868b4c010a",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:66889ebf646c",
+      "skillHash": "66889ebf646cacfe45aa16ccf51b28916bd21dbc69dba9b32878d53e21f42fad",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:6698e2e1d8b3",
+      "skillHash": "6698e2e1d8b3c61ab0d8400d8c1be31d3d1fa0b7ab8218fc9dc8bfa065217689",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:6768ee116c83",
+      "skillHash": "6768ee116c83d182a765c4c883e9d8e0cffa3a94e4548751a253a1524ae57638",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:69edf3ce77a3",
+      "skillHash": "69edf3ce77a33d2a5d233906cfb2847a8a07a1870be85ab730ef5a3a44f5bbf0",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:69f37a067844",
+      "skillHash": "69f37a06784497203ee84214ceea290824f5abf6886bb715e304586d446273ec",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:6cae5af30efe",
+      "skillHash": "6cae5af30efe8bf4db19ed6dcae49aa4c5d66aa0419743c7fcda7cf08e29b8ba",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 3,
+      "languages": [
+        "js",
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:6f0eb75223e1",
+      "skillHash": "6f0eb75223e12af5c75ec03304a57c98d07dd2f33beae9159d51851e02bd4f5b",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 23,
+      "languages": [
+        "python"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:6f52e285054a",
+      "skillHash": "6f52e285054aaf7e44fd1937aeedafb1c741185314a30d0b3525e14e0da643ac",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:6fe24e695242",
+      "skillHash": "6fe24e69524272c95759cc5b9c790b4eee35916ff597a0404ad88e3fefb6eb5c",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "python"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:6ff8bc13a668",
+      "skillHash": "6ff8bc13a6687d84fd5cb575d17bc0eb8f5d5d9e0ef4b75c8b0f55ea58e674de",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:7039fc563943",
+      "skillHash": "7039fc563943b6285bbf918d37a5c53859fd2b0710e6e29e332fe170df31886e",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:71d7540419bd",
+      "skillHash": "71d7540419bdd16fdd4e1a9c4d42b27357f4c389f0b8f4bb4506555632d5160b",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 9,
+      "languages": [
+        "python",
+        "shell"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:73cc3dae7bc1",
+      "skillHash": "73cc3dae7bc158a732da3ea22bbf4fa93ab44b3e30fded5cd91c228d6466ac18",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:74981fc67a5d",
+      "skillHash": "74981fc67a5dcb1d2ed4f3c7e6d8a4347ddb13bbfcd74cc732b21f23879bc244",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:75a4034625d9",
+      "skillHash": "75a4034625d970687123de44d7ea9ee065905106c578fd356e1734005e36ba48",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 5,
+      "languages": [
+        "python"
+      ],
+      "manifests": [
+        "setup.py"
+      ],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:75dae5e09e79",
+      "skillHash": "75dae5e09e79c66305a938c8e88eb5583cce66930deb50449995b328fcc21608",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:770b1078446e",
+      "skillHash": "770b1078446eab68f99fa0314c9932901c3bbd9cb5cb66f4660ea7be170fc27a",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 5,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:79892de3f872",
+      "skillHash": "79892de3f872684a6a75e270b0354ec103c4be3fb9b3edc2e183cd7794bd4c28",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:7a0a4c9db172",
+      "skillHash": "7a0a4c9db17282f49646e78f2124e582de19949d622156342ff24c5d22ce7ca9",
+      "trees": [
+        "agy-plugins"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:7a5d27079839",
+      "skillHash": "7a5d270798399d5b9aa583e22b2a53c30464d53156fff410249b0d9aa98f470b",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:7f355d717ea3",
+      "skillHash": "7f355d717ea3d6a076b0023823ee6eb9aafc9be73f712c070537772106d984b2",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 2,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:7fb47d508dc9",
+      "skillHash": "7fb47d508dc98281a1be61befc24e76726a22713401866c6d142e7798586ff4b",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 3,
+      "languages": [
+        "python",
+        "shell"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:7fb628abb536",
+      "skillHash": "7fb628abb536f236c71abd74447eb1a53cfa15b5ea6e9a30edd8a9fa74744390",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:80e970048861",
+      "skillHash": "80e9700488612fe139ece7533354d5993f2587307914551a98a8090aa50f1861",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-with-lockfile",
+      "scriptCount": 6,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [
+        "package.json"
+      ],
+      "lockfiles": [
+        "bun.lock"
+      ]
+    },
+    {
+      "skill": "skill:8131aac46d77",
+      "skillHash": "8131aac46d77958284948e8056f9f40870c4afb398e7dd331c1cb68ced573d0a",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 3,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:81427e49908a",
+      "skillHash": "81427e49908a1d10396952f02889e2817543218ccae963762487c4ccbde554b7",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:8146f5b9f4f0",
+      "skillHash": "8146f5b9f4f0f343fe7fd763bb95e52e72edb5ac3c91e884b500780738305770",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:816e4c7f9210",
+      "skillHash": "816e4c7f9210e6bb7f425cef7a6369214504ff1788106d24e0d5d96016d7f42d",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:83d657838d8c",
+      "skillHash": "83d657838d8cea1bf919735e94ba5cfbcffed675a15ada2c9a804844bc646eaf",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:847b2858d9d7",
+      "skillHash": "847b2858d9d7d59ff6c1a1fa3d2fc8ec866d20517f643e480110d31da6603dc4",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 2,
+      "languages": [
+        "python"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:84bb0816d6f3",
+      "skillHash": "84bb0816d6f399ccc2bc48ea624a054d98d9ab332bc3a7b47e6766a747a6ad4f",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "python"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:84e6a36681e4",
+      "skillHash": "84e6a36681e451ed5a58b60c4ca7bd9ad05de74a2d64ebf12e25dd50adf84b86",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:86838f441b6f",
+      "skillHash": "86838f441b6fc80871acf82e712a517ede81d6d582a78b301600565d156ec75b",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 16,
+      "languages": [
+        "python"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:892b1622cd9f",
+      "skillHash": "892b1622cd9f4a2fc758d082281383ace5e9aab141833252f4586142e1746be9",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:8f63d194d4f2",
+      "skillHash": "8f63d194d4f2b12d00d1adf7bda8bf935d95b211d537c9544025132a9ae7148c",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:90d205dcea68",
+      "skillHash": "90d205dcea68a71320408c7b5423c8ed3ca21b2c33d8c9c82a72542ad236f73c",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:90dd0760368c",
+      "skillHash": "90dd0760368c5685bf8c7779b7ddf1ca5f3296dbeb51be2cfb00633424f23890",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 2,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:90e678fa5c80",
+      "skillHash": "90e678fa5c80ffd9638a5314afbfeff46c8c4d21bc6cd2288cbefae102ddbd34",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 16,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:90e831fd6e2f",
+      "skillHash": "90e831fd6e2feda6a152fac1b6b7b0344e4298e4aaa036723e76b30d299bec33",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:918c1583f971",
+      "skillHash": "918c1583f971078a59412ac98a92f22e11c29e7bdf148a3602ed1f96d83b9bba",
+      "trees": [
+        "agy-plugins"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "shell"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:93695c28c0cb",
+      "skillHash": "93695c28c0cba22ed03e25b392f87685c761c26d258fb2a1c5984f783e23d0f6",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:942177d36ed6",
+      "skillHash": "942177d36ed66e5f3c8b868443945dbecf5de37d09407b97d89d26be3435465d",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:946288f6d843",
+      "skillHash": "946288f6d84301e98968484aed9dd66b734c3450c4beb13721777d190e8552aa",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:9533aefb9497",
+      "skillHash": "9533aefb949721a61647724b01b09449034ecfc9ba0acb64333dba1c067a8305",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:95da75eb4338",
+      "skillHash": "95da75eb4338cefe2d467f69c67ecf63d42f345f536f11e8b1ebf709f723d2a7",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:99c1d16fe30c",
+      "skillHash": "99c1d16fe30c7124b9c7c1beb1338b915f7e04cc30f42fb593e5830dbb5065e1",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "python"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:9a5146655006",
+      "skillHash": "9a51466550061381c02255a918e0c763971ee28f184e51768c984763a47d0230",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:9aae5a8e906f",
+      "skillHash": "9aae5a8e906f7eda484c09e5c6639aeba522360bdcb1375d3e04ffa5ea3bea38",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:9f2122edcb0f",
+      "skillHash": "9f2122edcb0fe5d294e804662743ee92f105dab11d382fdfa49eb56a611dc9da",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:9fd4c4b099b4",
+      "skillHash": "9fd4c4b099b4cdfc4e808061e653e8281be2261174134d36df2801113a51a9cf",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 2,
+      "languages": [
+        "python",
+        "shell"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:a0d56695b30f",
+      "skillHash": "a0d56695b30f21f465111aa5127e1d32b90912d72b437312e7595fe0f52f09d5",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:a3eb65f1b07c",
+      "skillHash": "a3eb65f1b07c487a1da9d03c9683adb3795b82af674bddb0dfe92fe53137cf6f",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:a491e9f97e3b",
+      "skillHash": "a491e9f97e3b2c8c2f15a32555048629da222f82a857aa73b1d6241605a63fdf",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:a67cc89b1f0f",
+      "skillHash": "a67cc89b1f0fdb449d8537d6d2ff0a8cbab266668586af52fbf59f2896ede00e",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 17,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:a7d089d2484c",
+      "skillHash": "a7d089d2484cee6512d35087c9e8bbd27c8c9ac699a9f6223dc912b7b6e8455f",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:a88e559f7bda",
+      "skillHash": "a88e559f7bdae65ba11fcf0248bd7dfa8e8c5ab534daf517e9d23e3fc683c8c5",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 5,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:aa2898c0ed62",
+      "skillHash": "aa2898c0ed62b1a58a64ff551c9a610687fd767b6c79f60909c18d70d7dd5bc4",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:aaf3712acd18",
+      "skillHash": "aaf3712acd18fabd7763e7289b0d6420c36b00f7f78ab5ed0867f60424f368e3",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 14,
+      "languages": [
+        "python",
+        "shell"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:ac2cd3d62940",
+      "skillHash": "ac2cd3d62940d43b3c8cf8dadc9192a9a6c1c1c8c1a99533558fbb2f27c78029",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 3,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:acbf358d6f2a",
+      "skillHash": "acbf358d6f2a2aaafc9b8cefa15b989c0b102d8f768523b3ef29839e5d7db93b",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 9,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:ad386e010cfa",
+      "skillHash": "ad386e010cfa0b06728bbd32fd90c8d8074dbfe4680dd0ef808281c31d7342f1",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:ae9f79b51260",
+      "skillHash": "ae9f79b512600bee514d116040240bb0c0294beef6ba6323463d1b417b35073d",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:af929fb7ba29",
+      "skillHash": "af929fb7ba29bb624224d881ca17f5e9ceb223d142e24b628766ee89c3973547",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:b03a57cc9d5c",
+      "skillHash": "b03a57cc9d5c20a6a2f6714c86b77ef05d99e557638ec59eb3d25d2f4e8f88a9",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "shell"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:b4a8234d9b43",
+      "skillHash": "b4a8234d9b43c895c39cff263efa4c76eb73081530a8d3e175baec626b6cf627",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:b793f14a1762",
+      "skillHash": "b793f14a1762615e1a7f5bac0180648dedbc140e2b5d35a472de0ffde9de9a73",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 10,
+      "languages": [
+        "python"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:b79772ca5edb",
+      "skillHash": "b79772ca5edb0a35d7f0517538d6a9e108fa470817b33340bb53b95df72fd0c9",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:b7cd24b22cd4",
+      "skillHash": "b7cd24b22cd43467324081ba51b2e113393e762175900efb1c23dc8c4b2dd3de",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:b926c89676e2",
+      "skillHash": "b926c89676e24d192f19ffc20eaef89612c35c789bb2e399f63a40414ebc3835",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:b94764d44705",
+      "skillHash": "b94764d4470516f8a3a33d48485426a8866008949cf915f8198224b3885ad103",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:bb12747abec3",
+      "skillHash": "bb12747abec3da1ec90e978e26b86141dbc3bcdb88a010d4c5502d79b81c830d",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:bc616345f9af",
+      "skillHash": "bc616345f9af20ab05ca2c5547c83fe2d16ad1e0890dacb5eff1a4d2a981bf65",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:bcfdb2b2178c",
+      "skillHash": "bcfdb2b2178cf7a042aeab861612b9e868675a8982f3131b797b424347f9bd66",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 2,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:bd376ae91e84",
+      "skillHash": "bd376ae91e8476227bae925043d14860bb9a0731f23834d51fd3189579ff578f",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 3,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:bdeb393eb2c9",
+      "skillHash": "bdeb393eb2c98107cd28cdd838e57081940d58e3dd9ab0e1b39569ebfbe19b08",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 3,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:bf7a7e92df95",
+      "skillHash": "bf7a7e92df959ba670adaf917f19f58cdeb31a169138b7f28104562705e7a2ce",
+      "trees": [
+        "agy-plugins"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:bfb2fa73043b",
+      "skillHash": "bfb2fa73043bfeb0079740df5082c2f639d5f4c8858cbf572f2b900078ea5898",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:bfc39154b07a",
+      "skillHash": "bfc39154b07ab89197cb141c4e32701d43c9c61cc635557cddfaa2c4f05bce66",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:c0e9cf58fddf",
+      "skillHash": "c0e9cf58fddf629451e5d6d3a130ca252cea78871b0044e1787d8cc417ad04ef",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:c0eca19b6539",
+      "skillHash": "c0eca19b6539b234c0827ad9a27e8ce47aa55a2e424c79919eb95c324278bf04",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:c14ed1d3deaa",
+      "skillHash": "c14ed1d3deaa4c491dc89f26cc2ad476a5688a9059cbc9be60d9ffb6ada893a1",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:c3971489ba69",
+      "skillHash": "c3971489ba69c931d2dc6f79b404ae47ce861f9f004125ec9a62382fc7599db4",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:c67094ddf9ae",
+      "skillHash": "c67094ddf9ae3811dc47e8a347a1586fc51700541e37b5961c5b81efe9e0a7b4",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:c7865eeb8fb6",
+      "skillHash": "c7865eeb8fb60dbce2f50ccde6469b51e8a8a03c2367af1fe509fe5d1c8aadbd",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:ccf995ada0a6",
+      "skillHash": "ccf995ada0a6bf113634d42d37264af81ec525a814fbc14cf23565da9bba4762",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:cd5c56b63ea8",
+      "skillHash": "cd5c56b63ea879a4c8fc2f48de61578760c75bfb6619364585fb764e014c288d",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:ce259a0f4927",
+      "skillHash": "ce259a0f4927edce388b9410c0cff8433030a7953cc872ea462c878bfd0ea577",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:ce621f771b20",
+      "skillHash": "ce621f771b201dab0139f707aeaa6244ec160e17420220dd62eca23fd33e4280",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:d1114a3e1d60",
+      "skillHash": "d1114a3e1d602f02fde0f8a65cdabaae014e84a7da1ee3bfd8ded40b2466ff47",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:d246c08279c5",
+      "skillHash": "d246c08279c52cef8cb44bc8a452e346814932a7ec57d767bff5ad8e39996509",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:d2a5e0f52088",
+      "skillHash": "d2a5e0f52088d1fff361f2058b382b7ebe338deac1b43298b99492c85728d365",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:d3716a540d16",
+      "skillHash": "d3716a540d16d6c6978ab2adc6feafa530844cf67413ecd447914f7f67c4fa16",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:d468cf5f2799",
+      "skillHash": "d468cf5f2799ff7e180ba23a89de431183feeb77e4bf7bc51ec5b9c2be16b8c9",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 6,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:d5962572c8f5",
+      "skillHash": "d5962572c8f57096b5e27e298316a9682930c4ed9b7fde28725264b9ef639884",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:d6239b918b69",
+      "skillHash": "d6239b918b69175828e8660751d38ed685c0d40387a47f9297db3955f41d8b57",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:d683ecdc9dff",
+      "skillHash": "d683ecdc9dffaa5e355ad5cd04ca9e5ed29560ea1d60d1f6e013d1b0558f995f",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 65,
+      "languages": [
+        "shell",
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:d718087790b1",
+      "skillHash": "d718087790b19fbe778cada01ccaa03c557e4310162a1c0146d0875a962f8df1",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 2,
+      "languages": [
+        "python"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:d86cb93662a6",
+      "skillHash": "d86cb93662a6c0f835a3cc42ba02af1c250ba8df60d7f8a3f8ea300859f04ed2",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:d8a849583686",
+      "skillHash": "d8a8495836862e761cb3eb68cf56857011d61999b4c0dafee899e5c10be92018",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:d8f931f061ea",
+      "skillHash": "d8f931f061ea6a5db26fcfd30c913b5a2616c31706611b71ec7e518ad758e6e2",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:da143fce8c6f",
+      "skillHash": "da143fce8c6f055cdab723bb7872246a52d4b13af79056817ff7d1ac360065e8",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:da2807d56888",
+      "skillHash": "da2807d5688896c96501f1ce8a61f3b6d04d7ffef16bde27557e5eeb6f136212",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 5,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:dbb4bc13fef6",
+      "skillHash": "dbb4bc13fef6d4c9e362746afc58158cbff84b860d7628c212827fffc6e3f9c5",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-with-lockfile",
+      "scriptCount": 20,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [
+        "package.json"
+      ],
+      "lockfiles": [
+        "bun.lock"
+      ]
+    },
+    {
+      "skill": "skill:dbdf2a359c2b",
+      "skillHash": "dbdf2a359c2bc5a9afd34a46cc4450f36478e0bf4b0db85f6124dcc4157085fa",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:dcc2978b2f1d",
+      "skillHash": "dcc2978b2f1df55e5070c368d5a0052b01ac02cfe27be8f81dbe29ab4b01b69d",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:dd0088e913dd",
+      "skillHash": "dd0088e913dd5901f148836cd297579adfa1af2b4f669e51b337befd1861a6b2",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:dfe37b735cc6",
+      "skillHash": "dfe37b735cc6c5ae979046ee651925ead7e5a3f8616c9cee9d09ce9beaabdc38",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:e089799318f2",
+      "skillHash": "e089799318f22adc23319f24c8f8b21ac5860a8ebf0cab9c5ec716a7360687e5",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 30,
+      "languages": [
+        "shell",
+        "ts"
+      ],
+      "manifests": [
+        "package.json"
+      ],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:e11562bf0b57",
+      "skillHash": "e11562bf0b5776583af0745ad5bd0d2425215921b2cacf9b2e2a40eaa843f9bf",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:e1baf3d41c60",
+      "skillHash": "e1baf3d41c60bfaa0477120a727b7c22ad0ba0cf95173a6d1afb77553c0ea5f9",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:e286ebd2891e",
+      "skillHash": "e286ebd2891ee8f16144c0477d3651f6d060f540a585551cb5a5f00ed82b7270",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 3,
+      "languages": [
+        "python"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:e3ef70bba386",
+      "skillHash": "e3ef70bba3864a3112d7be735c488874262a8958c536076ab35708a5fbdfce34",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:e65742f35da1",
+      "skillHash": "e65742f35da1fbd26488328fc96a0107465a97bec25f7341f1ef8a770232e03f",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:e8a556848b32",
+      "skillHash": "e8a556848b324944cbe366920c69abb33de03a8b39092e745c9dd68dab43ca82",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-with-lockfile",
+      "scriptCount": 16,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [
+        "package.json"
+      ],
+      "lockfiles": [
+        "bun.lock"
+      ]
+    },
+    {
+      "skill": "skill:e9afbcbff863",
+      "skillHash": "e9afbcbff8630ed320d3f1cbb2e5fa4623015f7ac7ad4852e903f1f796343f32",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:ea86af92794d",
+      "skillHash": "ea86af92794d2530d62ad92d790b8e84adae1734f288e8bf9d80f71793fae0f7",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:f08f0f88d3df",
+      "skillHash": "f08f0f88d3df97fd9586199f5e718cf91a4b8c8cfc83428e68ef8e99fdcd5871",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:f30b4df9281d",
+      "skillHash": "f30b4df9281daa847b126c38bcba208ff956709ff7287475cdc5bb1eea859e97",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:f6ac35e3badc",
+      "skillHash": "f6ac35e3badc88e039d89031ed604fa32a4ed23cc68784f5ac33b648246cd00a",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:f826901fa4d6",
+      "skillHash": "f826901fa4d6dc80d23b7370995e3ef4ff64ee42a764849044f8fac8ab4aa393",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:f834c7f9d3a3",
+      "skillHash": "f834c7f9d3a39f2a4d2652f0201626aa5335b07d4a0b53b3f4fbe1d668935bba",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-with-lockfile",
+      "scriptCount": 28,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [
+        "package.json"
+      ],
+      "lockfiles": [
+        "bun.lock"
+      ]
+    },
+    {
+      "skill": "skill:fa4c6e674926",
+      "skillHash": "fa4c6e674926f56a4953ae6bbebc2c3bd8e9c65b8e1ebadb7b9518baae97bb59",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 6,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:fb3252925347",
+      "skillHash": "fb32529253477175b69d9144e546baef9f3a202475a1dce07156b20a4aa3889c",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "python"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:fbd57c302acb",
+      "skillHash": "fbd57c302acb5efa93fe58fcfcffacae569dc9080a96d1c5188f732ade770f5c",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 3,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:fdc2177f7334",
+      "skillHash": "fdc2177f7334235994cda38836be4c8b0478521f858fa5dc488df6000e70162d",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 1,
+      "languages": [
+        "ts"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:fe786aeb3d69",
+      "skillHash": "fe786aeb3d69326479ad59c1791feec8ff2647d050e189c5a04163d0598f997b",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "scripted-no-lockfile",
+      "scriptCount": 2,
+      "languages": [
+        "js"
+      ],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:fee76dd570c9",
+      "skillHash": "fee76dd570c95c287b205af31f41e82334b74aa9873540ae39f6a77a9307bd20",
+      "trees": [
+        "hermes"
+      ],
+      "classification": "prose-only",
+      "scriptCount": 0,
+      "languages": [],
+      "manifests": [],
+      "lockfiles": []
+    },
+    {
+      "skill": "skill:ffeaaaeb4296",
+      "skillHash": "ffeaaaeb429634c0b5698d5179f113cc25755e3c7cdebea82382ae68c78f9bbf",
+      "trees": [
+        "claude",
+        "lifeos-runtime"
+      ],
+      "classification": "scripted-with-lockfile",
+      "scriptCount": 45,
+      "languages": [
+        "js",
+        "ts"
+      ],
+      "manifests": [
+        "package.json",
+        "package.json"
+      ],
+      "lockfiles": [
+        "bun.lock",
+        "bun.lock"
+      ]
+    }
+  ]
+}

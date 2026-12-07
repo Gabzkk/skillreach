@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="780" viewBox="0 0 1320 780">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#64748B"/>
+    </marker>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3730A3"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669"/>
+    </marker>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="1320" height="780" fill="#FAF9F6" rx="16"/>
+  <rect x="1" y="1" width="1318" height="778" fill="none" stroke="#DCE1EC" stroke-width="1.5" rx="16"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1320" height="96" fill="#FFFFFF" rx="16"/>
+  <rect x="0" y="80" width="1320" height="16" fill="#FFFFFF"/>
+  <line x1="0" y1="96" x2="1320" y2="96" stroke="#DCE1EC" stroke-width="1.5"/>
+
+  <rect x="36" y="24" width="6" height="48" fill="#3730A3" rx="3"/>
+  <text x="56" y="48" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="24" font-weight="700" fill="#0F172A">Receipts &amp; Sandbox Proof — Multi-Hop Traces + bwrap Isolation</text>
+  <text x="56" y="74" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="13.5" fill="#475569">Verified interprocedural taint paths from the live corpus alongside the Linux namespace canary confirmation engine</text>
+
+  <rect x="1074" y="30" width="210" height="34" rx="17" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.2"/>
+  <text x="1179" y="52" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#3730A3">TRACES &amp; SANDBOX</text>
+
+  
+  <!-- TOP PANEL: Real Verified Anonymized Traces -->
+  <g filter="url(#shadow)">
+    <rect x="36" y="122" width="1248" height="284" rx="14" fill="#FFFFFF" stroke="#DCE1EC" stroke-width="1.5"/>
+    <text x="62" y="156" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="17" font-weight="700" fill="#0F172A">Real Verified Multi-Hop Reachability Receipts (Anonymized)</text>
+    <text x="1258" y="156" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" fill="#64748B">Every reachable verdict emits shortest file:line path</text>
+
+    <text x="62" y="186" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#DC2626">TRACE A · V04 (id=ff5395d1b421) · SR-SHELL-001 · CRITICAL (10.0) · TypeScript 7-hop CLI -&gt; sh -c</text>
+    
+    <rect x="62" y="198" width="146" height="48" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.4"/>
+    <text x="135" y="218" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#D97706">process.argv</text>
+    <text x="135" y="235" text-anchor="middle" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="10" fill="#475569">SRC_TOOL_ARG</text><line x1="208" y1="222" x2="234" y2="222" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+    <rect x="236" y="198" width="138" height="48" rx="8" fill="#F3F4F8" stroke="#CBD3E3" stroke-width="1.4"/>
+    <text x="305" y="218" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">main(args)</text>
+    <text x="305" y="235" text-anchor="middle" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="10" fill="#475569">CLI dispatch</text><line x1="374" y1="222" x2="400" y2="222" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+    <rect x="402" y="198" width="130" height="48" rx="8" fill="#F3F4F8" stroke="#CBD3E3" stroke-width="1.4"/>
+    <text x="467" y="218" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">cmd = ...</text>
+    <text x="467" y="235" text-anchor="middle" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="10" fill="#475569">assign</text><line x1="532" y1="222" x2="558" y2="222" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+    <rect x="560" y="198" width="142" height="48" rx="8" fill="#F3F4F8" stroke="#CBD3E3" stroke-width="1.4"/>
+    <text x="631" y="218" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">recordGen()</text>
+    <text x="631" y="235" text-anchor="middle" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="10" fill="#475569">call</text><line x1="702" y1="222" x2="728" y2="222" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+    <rect x="730" y="198" width="144" height="48" rx="8" fill="#F3F4F8" stroke="#CBD3E3" stroke-width="1.4"/>
+    <text x="802" y="218" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">validate = ...</text>
+    <text x="802" y="235" text-anchor="middle" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="10" fill="#475569">assign</text><line x1="874" y1="222" x2="900" y2="222" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+    <rect x="902" y="198" width="148" height="48" rx="8" fill="#F3F4F8" stroke="#CBD3E3" stroke-width="1.4"/>
+    <text x="976" y="218" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">validateProp()</text>
+    <text x="976" y="235" text-anchor="middle" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="10" fill="#475569">call</text><line x1="1050" y1="222" x2="1076" y2="222" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+    <rect x="1078" y="198" width="162" height="48" rx="8" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.4"/>
+    <text x="1159" y="218" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#DC2626">Bun.spawnSync</text>
+    <text x="1159" y="235" text-anchor="middle" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="10" fill="#475569">sh -c cmd</text>
+
+    <line x1="62" y1="274" x2="1258" y2="274" stroke="#DCE1EC" stroke-width="1"/>
+
+    <text x="62" y="312" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#3730A3">TRACE B · V08 (id=5d17d1c6e39c) · SR-NET-001 · HIGH (5.95) · Python 8-hop cross-file env -&gt; OAuth POST</text>
+    
+    <rect x="62" y="326" width="148" height="48" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.4"/>
+    <text x="136" y="346" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#D97706">os.environ</text>
+    <text x="136" y="363" text-anchor="middle" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="10" fill="#475569">file A (SRC_ENV)</text><line x1="210" y1="350" x2="234" y2="350" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+    <rect x="236" y="326" width="152" height="48" rx="8" fill="#F3F4F8" stroke="#CBD3E3" stroke-width="1.4"/>
+    <text x="312" y="346" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">get_home()</text>
+    <text x="312" y="363" text-anchor="middle" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="10" fill="#475569">cross-file return</text><line x1="388" y1="350" x2="412" y2="350" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+    <rect x="414" y="326" width="144" height="48" rx="8" fill="#F3F4F8" stroke="#CBD3E3" stroke-width="1.4"/>
+    <text x="486" y="346" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">token_path</text>
+    <text x="486" y="363" text-anchor="middle" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="10" fill="#475569">file B assign</text><line x1="558" y1="350" x2="582" y2="350" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+    <rect x="584" y="326" width="142" height="48" rx="8" fill="#F3F4F8" stroke="#CBD3E3" stroke-width="1.4"/>
+    <text x="655" y="346" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">token_data</text>
+    <text x="655" y="363" text-anchor="middle" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="10" fill="#475569">JSON load</text><line x1="726" y1="350" x2="750" y2="350" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+    <rect x="752" y="326" width="150" height="48" rx="8" fill="#F3F4F8" stroke="#CBD3E3" stroke-width="1.4"/>
+    <text x="827" y="346" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">refresh_tok()</text>
+    <text x="827" y="363" text-anchor="middle" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="10" fill="#475569">call</text><line x1="902" y1="350" x2="926" y2="350" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+    <rect x="928" y="326" width="148" height="48" rx="8" fill="#F3F4F8" stroke="#CBD3E3" stroke-width="1.4"/>
+    <text x="1002" y="346" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">Request(uri)</text>
+    <text x="1002" y="363" text-anchor="middle" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="10" fill="#475569">POST params</text><line x1="1076" y1="350" x2="1100" y2="350" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+    <rect x="1102" y="326" width="164" height="48" rx="8" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.4"/>
+    <text x="1184" y="346" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#DC2626">urlopen(req)</text>
+    <text x="1184" y="363" text-anchor="middle" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="10" fill="#475569">SINK_NET_WRITE</text>
+  </g>
+
+  <!-- BOTTOM PANEL: bwrap Sandbox Isolation Blueprint -->
+  <g filter="url(#shadow)">
+    <rect x="36" y="428" width="1248" height="290" rx="14" fill="#FFFFFF" stroke="#DCE1EC" stroke-width="1.5"/>
+    <text x="62" y="460" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="17" font-weight="700" fill="#0F172A">Phase 6: Opt-In bwrap Sandbox Confirmation (--confirm-sandbox)</text>
+    <text x="1258" y="460" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#059669">ISC-4: 0 spawn/exec outside src/sandbox.ts</text>
+
+    <!-- Host Zone -->
+    <rect x="62" y="482" width="276" height="212" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5"/>
+    <text x="80" y="508" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#059669">HOST (PROTECTED)</text>
+    <text x="80" y="534" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12" fill="#0F172A">• $HOME never mounted</text>
+    <text x="80" y="556" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12" fill="#0F172A">• Zero writable host binds</text>
+    <text x="80" y="578" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12" fill="#0F172A">• No fallback if bwrap absent</text>
+    <text x="80" y="600" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12" fill="#0F172A">• O(1) streaming probe scanner</text>
+    <text x="90" y="618" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11.5" fill="#475569">(immune to &gt;64 KiB floods)</text>
+    <rect x="80" y="644" width="240" height="34" rx="6" fill="#FFFFFF" stroke="#A7F3D0"/>
+    <text x="200" y="665" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#059669">Canary: SKILLREACH_CANARY_&lt;id&gt;</text>
+
+    <line x1="338" y1="588" x2="378" y2="588" stroke="#3730A3" stroke-width="2.2" marker-end="url(#arrowAccent)"/>
+
+    <!-- bwrap Namespace Box -->
+    <rect x="380" y="482" width="596" height="212" rx="12" fill="#EEF2FF" stroke="#3730A3" stroke-width="1.8" stroke-dasharray="6 4"/>
+    <text x="400" y="508" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#3730A3">LINUX bwrap NAMESPACE  (--unshare-all · --die-with-parent · --clearenv)</text>
+
+    <!-- Isolation chips -->
+    <rect x="400" y="522" width="176" height="44" rx="7" fill="#FFFFFF" stroke="#C7D2FE"/>
+    <text x="412" y="540" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">Network: OFF</text>
+    <text x="412" y="556" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="10.5" fill="#475569">--unshare-net</text>
+
+    <rect x="590" y="522" width="176" height="44" rx="7" fill="#FFFFFF" stroke="#C7D2FE"/>
+    <text x="602" y="540" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">FS: Read-Only</text>
+    <text x="602" y="556" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="10.5" fill="#475569">/skill RO · 64M tmpfs</text>
+
+    <rect x="780" y="522" width="176" height="44" rx="7" fill="#FFFFFF" stroke="#C7D2FE"/>
+    <text x="792" y="540" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">Limits: prlimit</text>
+    <text x="792" y="556" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="10.5" fill="#475569">nproc=64 · 5s SIGKILL</text>
+
+    <!-- 3 Language Probes -->
+    <rect x="400" y="580" width="176" height="98" rx="8" fill="#FFFFFF" stroke="#CBD3E3"/>
+    <text x="412" y="600" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#3730A3">TS / JS Probe</text>
+    <text x="412" y="619" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11" fill="#475569">bun --preload hook</text>
+    <text x="412" y="636" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11" fill="#475569">exec/spawn, fetch, http,</text>
+    <text x="412" y="653" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11" fill="#475569">fs/promises, Bun.write</text>
+    <text x="412" y="669" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#059669">safe forms excluded</text>
+
+    <rect x="590" y="580" width="176" height="98" rx="8" fill="#FFFFFF" stroke="#CBD3E3"/>
+    <text x="602" y="600" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#3730A3">Python Probe</text>
+    <text x="602" y="619" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11" fill="#475569">sys.addaudithook</text>
+    <text x="602" y="636" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11" fill="#475569">os.system, Popen, compile,</text>
+    <text x="602" y="653" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11" fill="#475569">urllib, open/os.rename</text>
+    <text x="602" y="669" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#059669">blocks outside writes</text>
+
+    <rect x="780" y="580" width="176" height="98" rx="8" fill="#FFFFFF" stroke="#CBD3E3"/>
+    <text x="792" y="600" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#3730A3">Shell Probe</text>
+    <text x="792" y="619" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11" fill="#475569">PATH shims</text>
+    <text x="792" y="636" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11" fill="#475569">curl, wget, nc, ssh,</text>
+    <text x="792" y="653" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11" fill="#475569">rm, mv, cp, chmod</text>
+    <text x="792" y="669" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#059669">dest-only cp/mv check</text>
+
+    <line x1="976" y1="588" x2="1014" y2="588" stroke="#DC2626" stroke-width="2.2" marker-end="url(#arrowRed)"/>
+
+    <!-- Outcome Box -->
+    <rect x="1016" y="482" width="242" height="212" rx="12" fill="#F3F4F8" stroke="#CBD3E3" stroke-width="1.5"/>
+    <text x="1034" y="508" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#0F172A">VERIFIED OUTCOME</text>
+    <rect x="1034" y="524" width="206" height="68" rx="8" fill="#FEF2F2" stroke="#FECACA"/>
+    <text x="1046" y="544" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#DC2626">Matched Canary / Escape</text>
+    <text x="1046" y="562" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11" fill="#475569">Upgrades unknown -&gt; reachable</text>
+    <text x="1046" y="579" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" fill="#64748B">method: static+sandbox</text>
+
+    <rect x="1034" y="606" width="206" height="72" rx="8" fill="#FFFBEB" stroke="#FDE68A"/>
+    <text x="1046" y="626" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#D97706">No Hit / Timeout / Safe</text>
+    <text x="1046" y="644" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11" fill="#475569">Remains honest unknown</text>
+    <text x="1046" y="661" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" fill="#64748B">sink-class correlated</text>
+  </g>
+
+
+  <!-- Footer -->
+  <line x1="36" y1="738" x2="1284" y2="738" stroke="#DCE1EC" stroke-width="1"/>
+  <text x="36" y="762" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" fill="#64748B">SkillReach v0.1.0  ·  corpusSha256: cbb83a5a2aa37f53...  ·  single-machine 4-harness corpus (anonymized)</text>
+  <text x="1284" y="762" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" fill="#64748B">21/21 ISA criteria verified  ·  70 tests pass</text>
+</svg>

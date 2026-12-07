@@ -1,0 +1,20 @@
+{
+  "name": "skillreach",
+  "version": "0.1.0",
+  "description": "Reachability-ranked audit for AI agent skills: does untrusted input actually reach the vulnerable code?",
+  "bin": {
+    "skillreach": "./bin/skillreach"
+  },
+  "type": "module",
+  "scripts": {
+    "scan": "bun bin/skillreach scan",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "dependencies": {
+    "typescript": "5.8.3"
+  }
+}

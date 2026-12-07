@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="760" viewBox="0 0 1320 760">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#64748B"/>
+    </marker>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3730A3"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669"/>
+    </marker>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="1320" height="760" fill="#FAF9F6" rx="16"/>
+  <rect x="1" y="1" width="1318" height="758" fill="none" stroke="#DCE1EC" stroke-width="1.5" rx="16"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1320" height="96" fill="#FFFFFF" rx="16"/>
+  <rect x="0" y="80" width="1320" height="16" fill="#FFFFFF"/>
+  <line x1="0" y1="96" x2="1320" y2="96" stroke="#DCE1EC" stroke-width="1.5"/>
+
+  <rect x="36" y="24" width="6" height="48" fill="#3730A3" rx="3"/>
+  <text x="56" y="48" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="24" font-weight="700" fill="#0F172A">Validation Evidence — Hand-Verified Precision &amp; Corpus Hardening</text>
+  <text x="56" y="74" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="13.5" fill="#475569">Manual source-code inspection of 20 stratified reachable findings (+ 4 unknown, + 5 unreachable) across TS, Python, and Shell</text>
+
+  <rect x="1074" y="30" width="210" height="34" rx="17" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.2"/>
+  <text x="1179" y="52" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#3730A3">PRECISION · 85.0%</text>
+
+  
+  
+      <g filter="url(#shadow)">
+        <rect x="36" y="118" width="298" height="104" rx="12" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.5"/>
+        <rect x="36" y="118" width="298" height="28" rx="12" fill="#ECFDF5"/>
+        <rect x="36" y="136" width="298" height="10" fill="#ECFDF5"/>
+        <text x="52" y="137" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#059669">REACHABLE PRECISION</text>
+        <text x="52" y="182" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="28" font-weight="700" fill="#0F172A">85.0%</text>
+        <text x="52" y="206" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11.5" fill="#475569">17 / 20 TP (target &gt;= 80%)</text>
+      </g>
+
+      <g filter="url(#shadow)">
+        <rect x="352" y="118" width="298" height="104" rx="12" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.5"/>
+        <rect x="352" y="118" width="298" height="28" rx="12" fill="#FFFBEB"/>
+        <rect x="352" y="136" width="298" height="10" fill="#FFFBEB"/>
+        <text x="368" y="137" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#D97706">RECALL (HONEST)</text>
+        <text x="368" y="182" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="28" font-weight="700" fill="#0F172A">UNKNOWN</text>
+        <text x="368" y="206" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11.5" fill="#475569">No ground-truth oracle claimed</text>
+      </g>
+
+      <g filter="url(#shadow)">
+        <rect x="668" y="118" width="298" height="104" rx="12" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.5"/>
+        <rect x="668" y="118" width="298" height="28" rx="12" fill="#EEF2FF"/>
+        <rect x="668" y="136" width="298" height="10" fill="#EEF2FF"/>
+        <text x="684" y="137" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#3730A3">AUTOMATED TESTS</text>
+        <text x="684" y="182" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="28" font-weight="700" fill="#0F172A">70 / 70</text>
+        <text x="684" y="206" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11.5" fill="#475569">310 assertions · live bwrap</text>
+      </g>
+
+      <g filter="url(#shadow)">
+        <rect x="984" y="118" width="298" height="104" rx="12" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.5"/>
+        <rect x="984" y="118" width="298" height="28" rx="12" fill="#F0F9FF"/>
+        <rect x="984" y="136" width="298" height="10" fill="#F0F9FF"/>
+        <text x="1000" y="137" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0284C7">ISA COMPLETION</text>
+        <text x="1000" y="182" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="28" font-weight="700" fill="#0F172A">21 / 21</text>
+        <text x="1000" y="206" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11.5" fill="#475569">0 privacy leaks · 0 TS errors</text>
+      </g>
+
+  <!-- LEFT PANEL: Precision Bars + 20-Finding Verification Grid -->
+  <g filter="url(#shadow)">
+    <rect x="36" y="240" width="626" height="456" rx="14" fill="#FFFFFF" stroke="#DCE1EC" stroke-width="1.5"/>
+    <text x="62" y="270" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="16" font-weight="700" fill="#0F172A">Hand-Verified Precision by Verdict Class (29 Total Checked)</text>
+    
+      <text x="62" y="299" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#0F172A">reachable</text>
+      <rect x="166" y="288" width="340" height="14" rx="7" fill="#F3F4F8"/>
+      <rect x="166" y="288" width="289.0" height="14" rx="7" fill="#059669"/>
+      <text x="518" y="299" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">85.0% (17 / 20)</text>
+
+      <text x="62" y="331" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#0F172A">unknown</text>
+      <rect x="166" y="320" width="340" height="14" rx="7" fill="#F3F4F8"/>
+      <rect x="166" y="320" width="255.0" height="14" rx="7" fill="#D97706"/>
+      <text x="518" y="331" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">75.0% (3 / 4)</text>
+
+      <text x="62" y="363" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#0F172A">unreachable</text>
+      <rect x="166" y="352" width="340" height="14" rx="7" fill="#F3F4F8"/>
+      <rect x="166" y="352" width="340.0" height="14" rx="7" fill="#0284C7"/>
+      <text x="518" y="363" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">100.0% (5 / 5)</text>
+
+    <line x1="62" y1="378" x2="636" y2="378" stroke="#DCE1EC" stroke-width="1"/>
+    <text x="62" y="396" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#64748B">STRATIFIED 20-FINDING REACHABLE SAMPLE (17 TP · 3 FP · hops noted)</text>
+    
+      <rect x="62" y="408" width="106" height="58" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+      <text x="72" y="428" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V01</text>
+      <rect x="130" y="416" width="28" height="16" rx="4" fill="#059669"/>
+      <text x="144" y="428" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">TP</text>
+      <text x="72" y="447" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">SHELL</text>
+      <text x="158" y="458" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">2h</text>
+
+      <rect x="178" y="408" width="106" height="58" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+      <text x="188" y="428" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V02</text>
+      <rect x="246" y="416" width="28" height="16" rx="4" fill="#059669"/>
+      <text x="260" y="428" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">TP</text>
+      <text x="188" y="447" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">SHELL</text>
+      <text x="274" y="458" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">4h</text>
+
+      <rect x="294" y="408" width="106" height="58" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+      <text x="304" y="428" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V03</text>
+      <rect x="362" y="416" width="28" height="16" rx="4" fill="#059669"/>
+      <text x="376" y="428" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">TP</text>
+      <text x="304" y="447" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">SHELL</text>
+      <text x="390" y="458" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">6h</text>
+
+      <rect x="410" y="408" width="106" height="58" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+      <text x="420" y="428" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V04</text>
+      <rect x="478" y="416" width="28" height="16" rx="4" fill="#059669"/>
+      <text x="492" y="428" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">TP</text>
+      <text x="420" y="447" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">SHELL</text>
+      <text x="506" y="458" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">7h</text>
+
+      <rect x="526" y="408" width="106" height="58" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+      <text x="536" y="428" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V05</text>
+      <rect x="594" y="416" width="28" height="16" rx="4" fill="#059669"/>
+      <text x="608" y="428" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">TP</text>
+      <text x="536" y="447" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">NET</text>
+      <text x="622" y="458" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">2h</text>
+
+      <rect x="62" y="476" width="106" height="58" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+      <text x="72" y="496" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V06</text>
+      <rect x="130" y="484" width="28" height="16" rx="4" fill="#059669"/>
+      <text x="144" y="496" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">TP</text>
+      <text x="72" y="515" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">NET</text>
+      <text x="158" y="526" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">2h</text>
+
+      <rect x="178" y="476" width="106" height="58" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+      <text x="188" y="496" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V07</text>
+      <rect x="246" y="484" width="28" height="16" rx="4" fill="#059669"/>
+      <text x="260" y="496" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">TP</text>
+      <text x="188" y="515" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">NET</text>
+      <text x="274" y="526" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">4h</text>
+
+      <rect x="294" y="476" width="106" height="58" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+      <text x="304" y="496" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V08</text>
+      <rect x="362" y="484" width="28" height="16" rx="4" fill="#059669"/>
+      <text x="376" y="496" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">TP</text>
+      <text x="304" y="515" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">NET</text>
+      <text x="390" y="526" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">8h</text>
+
+      <rect x="410" y="476" width="106" height="58" rx="8" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.3"/>
+      <text x="420" y="496" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V09</text>
+      <rect x="478" y="484" width="28" height="16" rx="4" fill="#DC2626"/>
+      <text x="492" y="496" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">FP</text>
+      <text x="420" y="515" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">NET</text>
+      <text x="506" y="526" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">2h</text>
+
+      <rect x="526" y="476" width="106" height="58" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+      <text x="536" y="496" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V10</text>
+      <rect x="594" y="484" width="28" height="16" rx="4" fill="#059669"/>
+      <text x="608" y="496" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">TP</text>
+      <text x="536" y="515" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">CRED</text>
+      <text x="622" y="526" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">1h</text>
+
+      <rect x="62" y="544" width="106" height="58" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+      <text x="72" y="564" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V11</text>
+      <rect x="130" y="552" width="28" height="16" rx="4" fill="#059669"/>
+      <text x="144" y="564" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">TP</text>
+      <text x="72" y="583" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">CRED</text>
+      <text x="158" y="594" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">1h</text>
+
+      <rect x="178" y="544" width="106" height="58" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+      <text x="188" y="564" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V12</text>
+      <rect x="246" y="552" width="28" height="16" rx="4" fill="#059669"/>
+      <text x="260" y="564" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">TP</text>
+      <text x="188" y="583" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">CRED</text>
+      <text x="274" y="594" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">1h</text>
+
+      <rect x="294" y="544" width="106" height="58" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+      <text x="304" y="564" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V13</text>
+      <rect x="362" y="552" width="28" height="16" rx="4" fill="#059669"/>
+      <text x="376" y="564" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">TP</text>
+      <text x="304" y="583" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">CRED</text>
+      <text x="390" y="594" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">1h</text>
+
+      <rect x="410" y="544" width="106" height="58" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+      <text x="420" y="564" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V14</text>
+      <rect x="478" y="552" width="28" height="16" rx="4" fill="#059669"/>
+      <text x="492" y="564" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">TP</text>
+      <text x="420" y="583" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">CRED</text>
+      <text x="506" y="594" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">1h</text>
+
+      <rect x="526" y="544" width="106" height="58" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+      <text x="536" y="564" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V15</text>
+      <rect x="594" y="552" width="28" height="16" rx="4" fill="#059669"/>
+      <text x="608" y="564" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">TP</text>
+      <text x="536" y="583" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">FS</text>
+      <text x="622" y="594" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">2h</text>
+
+      <rect x="62" y="612" width="106" height="58" rx="8" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.3"/>
+      <text x="72" y="632" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V16</text>
+      <rect x="130" y="620" width="28" height="16" rx="4" fill="#DC2626"/>
+      <text x="144" y="632" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">FP</text>
+      <text x="72" y="651" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">FS</text>
+      <text x="158" y="662" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">2h</text>
+
+      <rect x="178" y="612" width="106" height="58" rx="8" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.3"/>
+      <text x="188" y="632" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V17</text>
+      <rect x="246" y="620" width="28" height="16" rx="4" fill="#DC2626"/>
+      <text x="260" y="632" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">FP</text>
+      <text x="188" y="651" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">FS</text>
+      <text x="274" y="662" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">2h</text>
+
+      <rect x="294" y="612" width="106" height="58" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+      <text x="304" y="632" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V18</text>
+      <rect x="362" y="620" width="28" height="16" rx="4" fill="#059669"/>
+      <text x="376" y="632" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">TP</text>
+      <text x="304" y="651" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">FS</text>
+      <text x="390" y="662" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">3h</text>
+
+      <rect x="410" y="612" width="106" height="58" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+      <text x="420" y="632" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V19</text>
+      <rect x="478" y="620" width="28" height="16" rx="4" fill="#059669"/>
+      <text x="492" y="632" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">TP</text>
+      <text x="420" y="651" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">FS</text>
+      <text x="506" y="662" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">3h</text>
+
+      <rect x="526" y="612" width="106" height="58" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+      <text x="536" y="632" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">V20</text>
+      <rect x="594" y="620" width="28" height="16" rx="4" fill="#059669"/>
+      <text x="608" y="632" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#FFFFFF">TP</text>
+      <text x="536" y="651" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">CRED</text>
+      <text x="622" y="662" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">1h</text>
+  </g>
+
+  <!-- RIGHT PANEL: Real-Corpus Hardening + Honest Open FPs -->
+  <g filter="url(#shadow)">
+    <rect x="684" y="240" width="600" height="456" rx="14" fill="#FFFFFF" stroke="#DCE1EC" stroke-width="1.5"/>
+    <text x="708" y="270" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="16" font-weight="700" fill="#0F172A">4 Static-Engine Bugs Fixed via Real-Corpus Audit</text>
+    
+      <rect x="708" y="284" width="550" height="48" rx="8" fill="#F3F4F8" stroke="#DCE1EC"/>
+      <text x="724" y="304" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">1. .ts generic arrows parsed as TSX</text>
+      <text x="724" y="322" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" fill="#059669">UNKNOWN_UNPARSED_LANG: 4 -&gt; 0 across all 197 skills</text>
+
+      <rect x="708" y="342" width="550" height="48" rx="8" fill="#F3F4F8" stroke="#DCE1EC"/>
+      <text x="724" y="362" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">2. readFileSync(process.env.*) matching .env</text>
+      <text x="724" y="380" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" fill="#059669">Scoped CRED_PATH_RE strictly to path string literals</text>
+
+      <rect x="708" y="400" width="550" height="48" rx="8" fill="#F3F4F8" stroke="#DCE1EC"/>
+      <text x="724" y="420" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">3. spawnSync(..., { env: process.env }) taint</text>
+      <text x="724" y="438" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" fill="#059669">Excluded options obj -&gt; surfaced 6- and 7-hop CLI paths</text>
+
+      <rect x="708" y="458" width="550" height="48" rx="8" fill="#F3F4F8" stroke="#DCE1EC"/>
+      <text x="724" y="478" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">4. Python os.environ['...TOKEN...'] = '1' write</text>
+      <text x="724" y="496" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" fill="#059669">Excluded LHS subscript writes from SINK_CRED_READ</text>
+
+    <line x1="708" y1="532" x2="1258" y2="532" stroke="#DCE1EC" stroke-width="1"/>
+    <text x="708" y="562" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="15" font-weight="700" fill="#0F172A">3 Honest False Positives Kept &amp; Documented (Not Hidden)</text>
+    
+      <circle cx="722" cy="588" r="3.5" fill="#DC2626"/>
+      <text x="734" y="593" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12" fill="#0F172A">V09 (SR-NET-001): Python urlopen self-tainted on hardcoded host</text>
+
+      <circle cx="722" cy="616" r="3.5" fill="#DC2626"/>
+      <text x="734" y="621" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12" fill="#0F172A">V16 (SR-FS-001): writeFileSync tainted by fetched body, not temp path</text>
+
+      <circle cx="722" cy="644" r="3.5" fill="#DC2626"/>
+      <text x="734" y="649" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12" fill="#0F172A">V17 (SR-FS-001): rmSync on per-PID temp dir under TMPDIR</text>
+    <rect x="708" y="662" width="550" height="24" rx="5" fill="#FFFBEB"/>
+    <text x="720" y="678" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#D97706">Full anonymized table + rationales: docs/VALIDATION.md</text>
+  </g>
+
+
+  <!-- Footer -->
+  <line x1="36" y1="718" x2="1284" y2="718" stroke="#DCE1EC" stroke-width="1"/>
+  <text x="36" y="742" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" fill="#64748B">SkillReach v0.1.0  ·  corpusSha256: cbb83a5a2aa37f53...  ·  single-machine 4-harness corpus (anonymized)</text>
+  <text x="1284" y="742" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" fill="#64748B">21/21 ISA criteria verified  ·  70 tests pass</text>
+</svg>

@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="760" viewBox="0 0 1320 760">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#64748B"/>
+    </marker>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3730A3"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669"/>
+    </marker>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="1320" height="760" fill="#FAF9F6" rx="16"/>
+  <rect x="1" y="1" width="1318" height="758" fill="none" stroke="#DCE1EC" stroke-width="1.5" rx="16"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1320" height="96" fill="#FFFFFF" rx="16"/>
+  <rect x="0" y="80" width="1320" height="16" fill="#FFFFFF"/>
+  <line x1="0" y1="96" x2="1320" y2="96" stroke="#DCE1EC" stroke-width="1.5"/>
+
+  <rect x="36" y="24" width="6" height="48" fill="#3730A3" rx="3"/>
+  <text x="56" y="48" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="24" font-weight="700" fill="#0F172A">How SkillReach Works — Reachability-First Audit Architecture</text>
+  <text x="56" y="74" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="13.5" fill="#475569">From four installed agent-skill trees to a ranked work queue with source-to-sink receipts and honest unknowns</text>
+
+  <rect x="1074" y="30" width="210" height="34" rx="17" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.2"/>
+  <text x="1179" y="52" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#3730A3">ARCHITECTURE · v0.1.0</text>
+
+  
+  <!-- Top Row: Stages 1 -> 2 -> 3 -> 4 -->
+  
+    <g filter="url(#shadow)">
+      <rect x="36" y="126" width="282" height="272" rx="12" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.5"/>
+      <rect x="36" y="126" width="282" height="46" rx="12" fill="#EEF2FF"/>
+      <rect x="36" y="160" width="282" height="12" fill="#EEF2FF"/>
+      <line x1="36" y1="172" x2="318" y2="172" stroke="#C7D2FE" stroke-width="1"/>
+      <rect x="50" y="137" width="26" height="24" rx="6" fill="#3730A3"/>
+      <text x="63" y="153" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#FFFFFF">01</text>
+      <text x="86" y="154" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">Corpus Discovery</text>
+      <circle cx="58" cy="202" r="3.2" fill="#3730A3"/>
+           <text x="70" y="207" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">Walks 4 harness skill trees</text>
+<circle cx="58" cy="230" r="3.2" fill="#3730A3"/>
+           <text x="70" y="235" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">Deduplicates via realpath</text>
+<circle cx="58" cy="258" r="3.2" fill="#3730A3"/>
+           <text x="70" y="263" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">Classifies lockfile vs prose</text>
+<circle cx="58" cy="286" r="3.2" fill="#3730A3"/>
+           <text x="70" y="291" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">Hashes files deterministically</text>
+<circle cx="58" cy="314" r="3.2" fill="#3730A3"/>
+           <text x="70" y="319" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">Loads .skillreach-ignore.json</text>
+      <rect x="48" y="356" width="258" height="28" rx="6" fill="#F3F4F8"/>
+      <text x="58" y="374" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" fill="#475569">307 raw -&gt; 197 unique (0.41s)</text>
+    </g>
+
+  <line x1="318" y1="262" x2="356" y2="262" stroke="#64748B" stroke-width="2" marker-end="url(#arrow)"/>
+
+  
+    <g filter="url(#shadow)">
+      <rect x="358" y="126" width="282" height="272" rx="12" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.5"/>
+      <rect x="358" y="126" width="282" height="46" rx="12" fill="#F0F9FF"/>
+      <rect x="358" y="160" width="282" height="12" fill="#F0F9FF"/>
+      <line x1="358" y1="172" x2="640" y2="172" stroke="#BAE6FD" stroke-width="1"/>
+      <rect x="372" y="137" width="26" height="24" rx="6" fill="#0284C7"/>
+      <text x="385" y="153" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#FFFFFF">02</text>
+      <text x="408" y="154" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">Lockfiles &amp; OSV Cache</text>
+      <circle cx="380" cy="202" r="3.2" fill="#0284C7"/>
+           <text x="392" y="207" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">Lockfiles only (no net resolve)</text>
+<circle cx="380" cy="230" r="3.2" fill="#0284C7"/>
+           <text x="392" y="235" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">bun.lock, package-lock, uv.lock</text>
+<circle cx="380" cy="258" r="3.2" fill="#0284C7"/>
+           <text x="392" y="263" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">Pinned requirements.txt</text>
+<circle cx="380" cy="286" r="3.2" fill="#0284C7"/>
+           <text x="392" y="291" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">Batch OSV.dev + 7d disk cache</text>
+<circle cx="380" cy="314" r="3.2" fill="#0284C7"/>
+           <text x="392" y="319" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">Missing lockfile -&gt; unknown</text>
+      <rect x="370" y="356" width="258" height="28" rx="6" fill="#F3F4F8"/>
+      <text x="380" y="374" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" fill="#475569">532 deps cached · offline safe</text>
+    </g>
+
+  <line x1="640" y1="262" x2="678" y2="262" stroke="#64748B" stroke-width="2" marker-end="url(#arrow)"/>
+
+  
+    <g filter="url(#shadow)">
+      <rect x="680" y="126" width="282" height="272" rx="12" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.5"/>
+      <rect x="680" y="126" width="282" height="46" rx="12" fill="#EEF2FF"/>
+      <rect x="680" y="160" width="282" height="12" fill="#EEF2FF"/>
+      <line x1="680" y1="172" x2="962" y2="172" stroke="#C7D2FE" stroke-width="1"/>
+      <rect x="694" y="137" width="26" height="24" rx="6" fill="#3730A3"/>
+      <text x="707" y="153" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#FFFFFF">03</text>
+      <text x="730" y="154" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">Call Graph &amp; Taint</text>
+      <circle cx="702" cy="202" r="3.2" fill="#3730A3"/>
+           <text x="714" y="207" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">TS/JS AST + Python + Shell</text>
+<circle cx="702" cy="230" r="3.2" fill="#3730A3"/>
+           <text x="714" y="235" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">SKILL.md command entrypoints</text>
+<circle cx="702" cy="258" r="3.2" fill="#3730A3"/>
+           <text x="714" y="263" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">4 untrusted source classes</text>
+<circle cx="702" cy="286" r="3.2" fill="#3730A3"/>
+           <text x="714" y="291" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">5 dangerous sink classes</text>
+<circle cx="702" cy="314" r="3.2" fill="#3730A3"/>
+           <text x="714" y="319" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">Context-sensitive shortest path</text>
+      <rect x="692" y="356" width="258" height="28" rx="6" fill="#F3F4F8"/>
+      <text x="702" y="374" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" fill="#475569">depth &lt;= 12 · nodes &lt;= 2000</text>
+    </g>
+
+  <line x1="962" y1="262" x2="1000" y2="262" stroke="#64748B" stroke-width="2" marker-end="url(#arrow)"/>
+
+  
+    <g filter="url(#shadow)">
+      <rect x="1002" y="126" width="282" height="272" rx="12" fill="#FFFFFF" stroke="#CBD3E3" stroke-width="1.5"/>
+      <rect x="1002" y="126" width="282" height="46" rx="12" fill="#F1F5F9"/>
+      <rect x="1002" y="160" width="282" height="12" fill="#F1F5F9"/>
+      <line x1="1002" y1="172" x2="1284" y2="172" stroke="#CBD3E3" stroke-width="1"/>
+      <rect x="1016" y="137" width="26" height="24" rx="6" fill="#334155"/>
+      <text x="1029" y="153" text-anchor="middle" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#FFFFFF">04</text>
+      <text x="1052" y="154" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">Tri-State Ranking</text>
+      <circle cx="1024" cy="202" r="3.2" fill="#334155"/>
+           <text x="1036" y="207" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">REACHABLE: full source-&gt;sink</text>
+<circle cx="1024" cy="230" r="3.2" fill="#334155"/>
+           <text x="1036" y="235" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">UNKNOWN: explicit break reason</text>
+<circle cx="1024" cy="258" r="3.2" fill="#334155"/>
+           <text x="1036" y="263" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">UNREACHABLE: proven no path</text>
+<circle cx="1024" cy="286" r="3.2" fill="#334155"/>
+           <text x="1036" y="291" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">IGNORED: audited suppression</text>
+<circle cx="1024" cy="314" r="3.2" fill="#334155"/>
+           <text x="1036" y="319" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">Score = sev x verdict x conf</text>
+      <rect x="1014" y="356" width="258" height="28" rx="6" fill="#F3F4F8"/>
+      <text x="1024" y="374" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" fill="#475569">Always prints unknown count</text>
+    </g>
+
+  <!-- Connector from Stage 04 down to Verdicts & Stage 05 -->
+  <path d="M 1143 398 L 1143 434 L 220 434 L 220 460" fill="none" stroke="#DC2626" stroke-width="2" marker-end="url(#arrowRed)"/>
+  <path d="M 1143 434 L 580 434 L 580 460" fill="none" stroke="#D97706" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <path d="M 1143 434 L 1143 460" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#arrowGreen)"/>
+
+  <!-- Bottom Row: 3 Verdict Outcomes + Opt-in bwrap Sandbox -->
+  <!-- Reachable Box -->
+  <g filter="url(#shadow)">
+    <rect x="36" y="464" width="368" height="226" rx="12" fill="#FFFFFF" stroke="#FECACA" stroke-width="1.8"/>
+    <rect x="36" y="464" width="368" height="40" rx="12" fill="#FEF2F2"/>
+    <rect x="36" y="492" width="368" height="12" fill="#FEF2F2"/>
+    <text x="54" y="490" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="13.5" font-weight="700" fill="#DC2626">REACHABLE  (multiplier 1.0x)</text>
+    <text x="54" y="532" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="13" fill="#0F172A">Complete unbroken hop chain from untrusted</text>
+    <text x="54" y="551" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="13" fill="#0F172A">input to sink — emitted with file:line receipts.</text>
+    <rect x="54" y="570" width="332" height="58" rx="8" fill="#F3F4F8" stroke="#DCE1EC"/>
+    <text x="66" y="592" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" fill="#475569">[1] REACHABLE CRITICAL (10.00) SR-SHELL-001</text>
+    <text x="66" y="612" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#DC2626">SKILL.md:7 -&gt; run.ts:3 -&gt; execSync:8</text>
+    <text x="54" y="660" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.2" font-weight="600" fill="#475569">Outputs: Terminal · --json · --sarif · --anonymize</text>
+  </g>
+
+  <!-- Unknown + Sandbox Box -->
+  <g filter="url(#shadow)">
+    <rect x="424" y="464" width="512" height="226" rx="12" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.8"/>
+    <rect x="424" y="464" width="512" height="40" rx="12" fill="#FFFBEB"/>
+    <rect x="424" y="492" width="512" height="12" fill="#FFFBEB"/>
+    <text x="442" y="490" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="13.5" font-weight="700" fill="#D97706">UNKNOWN  (0.35x)  +  STAGE 05: bwrap SANDBOX</text>
+    <text x="442" y="530" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">Static blind spot (dynamic import, subprocess, no lockfile, prose).</text>
+    <text x="442" y="549" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12.5" fill="#0F172A">Never hidden — opt-in --confirm-sandbox probes runnable scripts:</text>
+
+    <rect x="442" y="566" width="226" height="104" rx="8" fill="#F3F4F8" stroke="#DCE1EC"/>
+    <text x="454" y="586" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#0F172A">bwrap Isolation Guards</text>
+    <text x="454" y="605" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">--unshare-all (no network)</text>
+    <text x="454" y="622" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">--ro-bind skill -&gt; /skill</text>
+    <text x="454" y="639" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">64M tmpfs + prlimit + 5s kill</text>
+    <text x="454" y="656" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#475569">0 writable host mounts</text>
+
+    <line x1="668" y1="618" x2="696" y2="618" stroke="#D97706" stroke-width="2" marker-end="url(#arrowAmber)"/>
+
+    <rect x="698" y="566" width="220" height="104" rx="8" fill="#F3F4F8" stroke="#DCE1EC"/>
+    <text x="710" y="586" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#0F172A">Canary Verdict</text>
+    <text x="710" y="608" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11.5" fill="#DC2626">Canary hit / escape attempt:</text>
+    <text x="710" y="624" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#DC2626">-&gt; upgrade to REACHABLE</text>
+    <text x="710" y="646" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11.5" fill="#D97706">No hit or bwrap absent:</text>
+    <text x="710" y="662" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="10.5" fill="#D97706">-&gt; stay UNKNOWN (honest)</text>
+  </g>
+
+  <!-- Unreachable Box -->
+  <g filter="url(#shadow)">
+    <rect x="956" y="464" width="328" height="226" rx="12" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.8"/>
+    <rect x="956" y="464" width="328" height="40" rx="12" fill="#ECFDF5"/>
+    <rect x="956" y="492" width="328" height="12" fill="#ECFDF5"/>
+    <text x="974" y="490" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="13.5" font-weight="700" fill="#059669">UNREACHABLE  (0.05x)</text>
+    <text x="974" y="532" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="13" fill="#0F172A">Sink or CVE is present, but</text>
+    <text x="974" y="551" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="13" fill="#0F172A">statically proven unreachable</text>
+    <text x="974" y="570" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="13" fill="#0F172A">from all untrusted inputs.</text>
+    <rect x="974" y="590" width="292" height="80" rx="8" fill="#ECFDF5" stroke="#A7F3D0"/>
+    <text x="986" y="614" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="12" font-weight="700" fill="#059669">Reported, never silently dropped</text>
+    <text x="986" y="634" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11.5" fill="#475569">Demoted to bottom of queue or hidden</text>
+    <text x="986" y="652" font-family="'Adwaita Sans', 'Liberation Sans', sans-serif" font-size="11.5" fill="#475569">with --min-verdict unknown (+ count).</text>
+  </g>
+
+
+  <!-- Footer -->
+  <line x1="36" y1="718" x2="1284" y2="718" stroke="#DCE1EC" stroke-width="1"/>
+  <text x="36" y="742" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" fill="#64748B">SkillReach v0.1.0  ·  corpusSha256: cbb83a5a2aa37f53...  ·  single-machine 4-harness corpus (anonymized)</text>
+  <text x="1284" y="742" text-anchor="end" font-family="'JetBrainsMono Nerd Font', 'Liberation Mono', monospace" font-size="11" fill="#64748B">21/21 ISA criteria verified  ·  70 tests pass</text>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "rules": [
+    {
+      "ruleId": "SR-SHELL-001",
+      "sink": "execSync",
+      "reason": "Reviewed test harness fixture",
+      "owner": "security-eng"
+    }
+  ]
+}

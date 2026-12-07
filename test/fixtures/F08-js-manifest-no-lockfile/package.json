@@ -1,0 +1,7 @@
+{
+  "name": "f08-demo",
+  "version": "1.0.0",
+  "dependencies": {
+    "minimist": "^1.2.0"
+  }
+}
